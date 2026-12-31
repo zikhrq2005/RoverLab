@@ -1,0 +1,6 @@
+id,recorded,source,scene,seed,robots,planner,drive,state,seconds,coverage_pct,cleaned_cells,available_cells,spots_cleaned,spots_total,contacts,distance_m,services,replans,yields,power_used_pct,points_per_meter,area_m2_per_min
+Home-20261231-105539-758640,2026-12-31 10:55:39,Benchmark,Home,17,2,A*,classic,complete,556.0,100.0,5859,5859,26,26,0,252.35,4,14,0,224.9,23.22,6.323
+Home-20261231-105554-575814,2026-12-31 10:55:54,Benchmark,Home,17,2,A*,dwa,complete,613.8,100.0,5859,5859,26,26,0,263.2,4,17,0,236.02,22.26,5.727
+Home-20261231-105608-778201,2026-12-31 10:56:08,Benchmark,Home,17,2,A*,ppo,complete,634.7,100.0,5859,5859,26,26,0,259.82,4,12,0,234.82,22.55,5.539
+Home-20261231-105623-200976,2026-12-31 10:56:23,Benchmark,Home,17,2,A*,ddqn,complete,634.0,100.0,5859,5859,26,26,0,257.93,4,16,0,232.38,22.72,5.545
+Home-20261231-105637-390992,2026-12-31 10:56:37,Benchmark,Home,17,2,A*,sac,complete,611.0,100.0,5859,5859,26,26,0,256.46,4,19,0,230.18,22.85,5.754

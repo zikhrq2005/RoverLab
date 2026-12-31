@@ -1,0 +1,61 @@
+name: Build and verify Windows release
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y msitools nsis gcc-mingw-w64-x86-64-posix binutils-mingw-w64-x86-64
+          python -m pip install pillow==11.3.0
+      - name: Package locked runtime and source
+        run: |
+          python packaging/windows/build.py
+          git archive --format zip --prefix RoverLab-V5/ -o dist/RoverLab-Source.zip HEAD
+          cd dist
+          sha256sum *.zip > SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RoverLab-V5
+          path: dist/
+          compression-level: 0
+          if-no-files-found: error
+  verify:
+    needs: package
+    runs-on: windows-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: RoverLab-V5
+      - name: Test extracted and installed EXEs
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          function Invoke-RoverCheck($exe, $argument) {
+            $proc = Start-Process -FilePath $exe -ArgumentList $argument -PassThru -Wait
+            if ($proc.ExitCode -ne 0) {
+              Get-Content "$env:LOCALAPPDATA\RoverLab\error.log" -ErrorAction SilentlyContinue
+              throw "Failed $exe $argument"
+            }
+          }
+          Expand-Archive -Path RoverLab-Windows.zip -DestinationPath "$env:RUNNER_TEMP\Portable test"
+          $portable = "$env:RUNNER_TEMP\Portable test\RoverLab"
+          $installed = "$env:LOCALAPPDATA\Programs\RoverLab"
+          $report = "$env:LOCALAPPDATA\RoverLab\self-test.pdf"
+          Invoke-RoverCheck "$portable\RoverLab.exe" '--self-test'
+          if (!(Test-Path $report)) { throw 'Missing portable PDF' }
+          Remove-Item $report
+          Invoke-RoverCheck "$portable\Install.exe" '/S'
+          Invoke-RoverCheck "$installed\RoverLab.exe" '--self-test'
+          if (!(Test-Path $report)) { throw 'Missing installed PDF' }
+          Invoke-RoverCheck "$installed\Uninstall.exe" '/S'
+          if (Test-Path "$installed\RoverLab.exe") { throw 'Uninstall incomplete' }

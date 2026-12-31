@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.npz binary
+*.png binary
+src/cleaning_slam/models/*.csv linguist-generated=true
+*.cmd text eol=crlf
+
+*.gz binary
+*.pdf binary
+docs/samples/* linguist-generated=true

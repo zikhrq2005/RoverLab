@@ -1,0 +1,15 @@
+scene,robots,seed,mode,planner,status,clean,available,remaining_spots,contacts,seconds,meters,services,min_separation_m,replans,astar_fallbacks
+Home,1,17,sac,A*,COMPLETE,5859,5859,0,0,1177.4,274.8,3,,9,0
+Home,2,17,sac,A*,COMPLETE,5859,5859,0,0,611.0,256.46,4,2.963,19,0
+Hospital,1,17,sac,A*,COMPLETE,5179,5179,0,0,1169.0,265.9,3,,11,0
+Hospital,2,17,sac,A*,COMPLETE,5179,5179,0,0,516.4,225.24,4,1.765,8,0
+Office,1,17,sac,A*,COMPLETE,5510,5510,0,0,1496.8,335.67,4,,39,0
+Office,2,17,sac,A*,COMPLETE,5510,5510,0,0,943.4,336.54,5,1.07,46,0
+Warehouse,1,17,sac,A*,COMPLETE,5938,5938,0,0,1456.4,323.73,4,,11,0
+Warehouse,2,17,sac,A*,COMPLETE,5938,5938,0,0,635.4,254.39,4,1.959,7,0
+Supermarket,1,17,sac,A*,COMPLETE,5269,5269,0,0,1076.1,233.73,3,,1,0
+Supermarket,2,17,sac,A*,COMPLETE,5269,5269,0,0,618.5,260.88,4,2.438,6,0
+Custom lab,1,17,sac,A*,COMPLETE,9977,9977,0,0,1579.8,389.36,4,,1,0
+Custom lab,2,17,sac,A*,COMPLETE,9977,9977,0,0,719.7,343.49,4,0.629,2,0
+Random,1,17,sac,A*,COMPLETE,5781,5781,0,0,1216.5,268.31,3,,16,0
+Random,2,17,sac,A*,COMPLETE,5781,5781,0,0,695.2,290.74,4,0.687,14,0

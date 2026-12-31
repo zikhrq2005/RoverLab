@@ -1,0 +1,457 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="cleaning_robot">
+  <material name="blue">
+    <color rgba="0 0.3 0.8 1" />
+  </material>
+  <material name="black">
+    <color rgba="0.1 0.1 0.1 1" />
+  </material>
+  <link name="base_footprint" />
+  <joint name="base_joint" type="fixed">
+    <parent link="base_footprint" />
+    <child link="base_link" />
+    <origin xyz="0 0 0.08" rpy="0 0 0" />
+  </joint>
+  <link name="base_link">
+    <collision>
+      <geometry>
+        <cylinder radius="0.22" length="0.08" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="2.5" />
+      <inertia ixx="0.031" ixy="0.0" ixz="0.0" iyy="0.031" iyz="0.0" izz="0.06" />
+      <origin xyz="0.024 0 0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 -0.017" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.219" length="0.061" />
+      </geometry>
+      <material name="finish_142740">
+        <color rgba="0.0784314 0.152941 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.006" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.221" length="0.016" />
+      </geometry>
+      <material name="finish_12C3B7">
+        <color rgba="0.0705882 0.764706 0.717647 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.031" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.212" length="0.038" />
+      </geometry>
+      <material name="finish_F3F6F1">
+        <color rgba="0.952941 0.964706 0.945098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.051" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.184" length="0.008" />
+      </geometry>
+      <material name="finish_D2E4E4">
+        <color rgba="0.823529 0.894118 0.894118 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.056" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.118" length="0.012" />
+      </geometry>
+      <material name="finish_142740">
+        <color rgba="0.0784314 0.152941 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.06" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.088" length="0.015" />
+      </geometry>
+      <material name="finish_3B5770">
+        <color rgba="0.231373 0.341176 0.439216 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 -0.137 0.056" rpy="0 0 0" />
+      <geometry>
+        <box size="0.075 0.012 0.006" />
+      </geometry>
+      <material name="finish_2271A3">
+        <color rgba="0.133333 0.443137 0.639216 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0.137 0.056" rpy="0 0 0" />
+      <geometry>
+        <box size="0.075 0.012 0.006" />
+      </geometry>
+      <material name="finish_2271A3">
+        <color rgba="0.133333 0.443137 0.639216 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.146 -0.015 0.056" rpy="0 0 0.56" />
+      <geometry>
+        <box size="0.048 0.009 0.009" />
+      </geometry>
+      <material name="finish_12C3B7">
+        <color rgba="0.0705882 0.764706 0.717647 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.146 0.015 0.056" rpy="0 0 -0.56" />
+      <geometry>
+        <box size="0.048 0.009 0.009" />
+      </geometry>
+      <material name="finish_12C3B7">
+        <color rgba="0.0705882 0.764706 0.717647 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.142461 -0.0610729 0.056" rpy="0 0 0.405" />
+      <geometry>
+        <box size="0.025 0.006 0.006" />
+      </geometry>
+      <material name="finish_142740">
+        <color rgba="0.0784314 0.152941 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.147373 -0.0480216 0.056" rpy="0 0 0.315" />
+      <geometry>
+        <box size="0.025 0.006 0.006" />
+      </geometry>
+      <material name="finish_142740">
+        <color rgba="0.0784314 0.152941 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.151093 -0.0345815 0.056" rpy="0 0 0.225" />
+      <geometry>
+        <box size="0.025 0.006 0.006" />
+      </geometry>
+      <material name="finish_142740">
+        <color rgba="0.0784314 0.152941 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.15359 -0.0208615 0.056" rpy="0 0 0.135" />
+      <geometry>
+        <box size="0.025 0.006 0.006" />
+      </geometry>
+      <material name="finish_142740">
+        <color rgba="0.0784314 0.152941 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.154843 -0.00697265 0.056" rpy="0 0 0.045" />
+      <geometry>
+        <box size="0.025 0.006 0.006" />
+      </geometry>
+      <material name="finish_142740">
+        <color rgba="0.0784314 0.152941 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.154843 0.00697265 0.056" rpy="0 0 -0.045" />
+      <geometry>
+        <box size="0.025 0.006 0.006" />
+      </geometry>
+      <material name="finish_142740">
+        <color rgba="0.0784314 0.152941 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.15359 0.0208615 0.056" rpy="0 0 -0.135" />
+      <geometry>
+        <box size="0.025 0.006 0.006" />
+      </geometry>
+      <material name="finish_142740">
+        <color rgba="0.0784314 0.152941 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.151093 0.0345815 0.056" rpy="0 0 -0.225" />
+      <geometry>
+        <box size="0.025 0.006 0.006" />
+      </geometry>
+      <material name="finish_142740">
+        <color rgba="0.0784314 0.152941 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.147373 0.0480216 0.056" rpy="0 0 -0.315" />
+      <geometry>
+        <box size="0.025 0.006 0.006" />
+      </geometry>
+      <material name="finish_142740">
+        <color rgba="0.0784314 0.152941 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="-0.142461 0.0610729 0.056" rpy="0 0 -0.405" />
+      <geometry>
+        <box size="0.025 0.006 0.006" />
+      </geometry>
+      <material name="finish_142740">
+        <color rgba="0.0784314 0.152941 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.128 -0.125 -0.062" rpy="0 0 0" />
+      <geometry>
+        <box size="0.118 0.008 0.01" />
+      </geometry>
+      <material name="finish_0B1621">
+        <color rgba="0.0431373 0.0862745 0.129412 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.128 -0.125 -0.062" rpy="0 0 0.785398" />
+      <geometry>
+        <box size="0.118 0.008 0.01" />
+      </geometry>
+      <material name="finish_0B1621">
+        <color rgba="0.0431373 0.0862745 0.129412 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.128 -0.125 -0.062" rpy="0 0 1.5708" />
+      <geometry>
+        <box size="0.118 0.008 0.01" />
+      </geometry>
+      <material name="finish_0B1621">
+        <color rgba="0.0431373 0.0862745 0.129412 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.128 -0.125 -0.062" rpy="0 0 2.35619" />
+      <geometry>
+        <box size="0.118 0.008 0.01" />
+      </geometry>
+      <material name="finish_0B1621">
+        <color rgba="0.0431373 0.0862745 0.129412 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.128 0.125 -0.062" rpy="0 0 0" />
+      <geometry>
+        <box size="0.118 0.008 0.01" />
+      </geometry>
+      <material name="finish_0B1621">
+        <color rgba="0.0431373 0.0862745 0.129412 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.128 0.125 -0.062" rpy="0 0 0.785398" />
+      <geometry>
+        <box size="0.118 0.008 0.01" />
+      </geometry>
+      <material name="finish_0B1621">
+        <color rgba="0.0431373 0.0862745 0.129412 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.128 0.125 -0.062" rpy="0 0 1.5708" />
+      <geometry>
+        <box size="0.118 0.008 0.01" />
+      </geometry>
+      <material name="finish_0B1621">
+        <color rgba="0.0431373 0.0862745 0.129412 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0.128 0.125 -0.062" rpy="0 0 2.35619" />
+      <geometry>
+        <box size="0.118 0.008 0.01" />
+      </geometry>
+      <material name="finish_0B1621">
+        <color rgba="0.0431373 0.0862745 0.129412 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="left_wheel">
+    <visual>
+      <geometry>
+        <cylinder radius="0.05" length="0.02" />
+      </geometry>
+      <material name="black" />
+    </visual>
+    <collision>
+      <geometry>
+        <cylinder radius="0.05" length="0.02" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.2" />
+      <inertia ixx="0.00013" ixy="0.0" ixz="0.0" iyy="0.00013" iyz="0.0" izz="0.00025" />
+    </inertial>
+  </link>
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="left_wheel" />
+    <origin xyz="0 0.16 -0.03" rpy="-1.5708 0 0" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <link name="right_wheel">
+    <visual>
+      <geometry>
+        <cylinder radius="0.05" length="0.02" />
+      </geometry>
+      <material name="black" />
+    </visual>
+    <collision>
+      <geometry>
+        <cylinder radius="0.05" length="0.02" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.2" />
+      <inertia ixx="0.00013" ixy="0.0" ixz="0.0" iyy="0.00013" iyz="0.0" izz="0.00025" />
+    </inertial>
+  </link>
+  <joint name="right_wheel_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="right_wheel" />
+    <origin xyz="0 -0.16 -0.03" rpy="-1.5708 0 0" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <link name="caster_wheel">
+    <visual>
+      <geometry>
+        <sphere radius="0.02" />
+      </geometry>
+      <material name="black" />
+    </visual>
+    <collision>
+      <geometry>
+        <sphere radius="0.02" />
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.1" />
+      <inertia ixx="0.000016" ixy="0.0" ixz="0.0" iyy="0.000016" iyz="0.0" izz="0.000016" />
+    </inertial>
+  </link>
+  <joint name="caster_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="caster_wheel" />
+    <origin xyz="0.15 0 -0.06" rpy="0 0 0" />
+  </joint>
+  <link name="lidar_link">
+    <visual>
+      <origin xyz="0 0 -0.022" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.059" length="0.022" />
+      </geometry>
+      <material name="finish_142740">
+        <color rgba="0.0784314 0.152941 0.25098 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 -0.009" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.052" length="0.006" />
+      </geometry>
+      <material name="finish_12C3B7">
+        <color rgba="0.0705882 0.764706 0.717647 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.001" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.046" length="0.014" />
+      </geometry>
+      <material name="finish_0B1621">
+        <color rgba="0.0431373 0.0862745 0.129412 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.012" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.051" length="0.009" />
+      </geometry>
+      <material name="finish_F4A338">
+        <color rgba="0.956863 0.639216 0.219608 1" />
+      </material>
+    </visual>
+    <visual>
+      <origin xyz="0 0 0.019" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.039" length="0.007" />
+      </geometry>
+      <material name="finish_142740">
+        <color rgba="0.0784314 0.152941 0.25098 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="lidar_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="lidar_link" />
+    <origin xyz="0 0 0.098" rpy="0 0 0" />
+  </joint>
+  <gazebo reference="left_wheel">
+    <material>Gazebo/Black</material>
+    <mu1>1.20</mu1>
+    <mu2>1.20</mu2>
+  </gazebo>
+  <gazebo reference="right_wheel">
+    <material>Gazebo/Black</material>
+    <mu1>1.20</mu1>
+    <mu2>1.20</mu2>
+  </gazebo>
+  <gazebo reference="caster_wheel">
+    <material>Gazebo/Black</material>
+    <mu1>0.001</mu1>
+    <mu2>0.001</mu2>
+  </gazebo>
+  <gazebo>
+    <plugin filename="gz-sim-diff-drive-system" name="gz::sim::systems::DiffDrive">
+      <left_joint>left_wheel_joint</left_joint>
+      <right_joint>right_wheel_joint</right_joint>
+      <wheel_separation>0.32</wheel_separation>
+      <wheel_radius>0.05</wheel_radius>
+      <odom_publish_frequency>30</odom_publish_frequency>
+      <topic>cmd_vel</topic>
+      <odom_topic>odom</odom_topic>
+      <frame_id>odom</frame_id>
+      <child_frame_id>base_footprint</child_frame_id>
+    </plugin>
+  </gazebo>
+  <gazebo>
+    <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher">
+      <topic>joint_states</topic>
+      <joint_name>left_wheel_joint</joint_name>
+      <joint_name>right_wheel_joint</joint_name>
+    </plugin>
+  </gazebo>
+  <gazebo reference="lidar_link">
+    <sensor type="gpu_lidar" name="lidar_sensor">
+      <pose>0 0 0 0 0 0</pose>
+      <visualize>false</visualize>
+      <update_rate>10</update_rate>
+      <topic>scan</topic>
+      <gz_frame_id>lidar_link</gz_frame_id>
+      <lidar>
+        <scan>
+          <horizontal>
+            <samples>72</samples>
+            <resolution>1</resolution>
+            <min_angle>-3.14159</min_angle>
+            <max_angle>3.14159</max_angle>
+          </horizontal>
+        </scan>
+        <range>
+          <min>0.12</min>
+          <max>8.0</max>
+        </range>
+      </lidar>
+    </sensor>
+  </gazebo>
+</robot>

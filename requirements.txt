@@ -1,0 +1,2 @@
+# Python tools, ROS-independent inference and simulator tests
+numpy>=1.26,<3

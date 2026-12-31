@@ -1,0 +1,11 @@
+scene,seed,controller,rgb_and_map,state,cleaned_cells,accessible_cells,spots_cleared,spots_total,services,contacts,time_s,path_m,positive_frames
+Home,17,ppo,0,COMPLETE,5859,5859,26,26,5,0,1779.9,408.51,0
+Hospital,17,ppo,0,COMPLETE,5179,5179,26,26,4,0,1326.6,304.42,0
+Office,17,ppo,0,COMPLETE,5510,5510,26,26,4,0,1612.4,357.48,0
+Warehouse,17,ppo,0,COMPLETE,5938,5938,26,26,8,0,3153.5,737.14,0
+Supermarket,17,ppo,0,COMPLETE,5269,5269,26,26,6,0,2135.9,488.85,0
+Custom lab,17,ppo,0,COMPLETE,9977,9977,26,26,4,0,1738.3,395.66,0
+Random,17,ppo,0,COMPLETE,5781,5781,26,26,4,0,1562.5,353.11,0
+Home,17,classic,0,COMPLETE,5859,5859,26,26,4,0,1489.4,369.38,0
+Home,17,ddqn,0,COMPLETE,5859,5859,26,26,4,0,1602.5,367.71,0
+Home,17,ppo,1,COMPLETE,5859,5859,26,26,5,0,1817.8,407.97,73

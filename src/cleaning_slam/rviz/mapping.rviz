@@ -1,0 +1,71 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Background Color: 15; 24; 36
+    Fixed Frame: map
+    Frame Rate: 30
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 24
+      Color: 95; 115; 140
+      Alpha: 0.3
+    - Class: rviz_default_plugins/Map
+      Name: Occupancy
+      Enabled: true
+      Alpha: 0.85
+      Topic:
+        Value: /map
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+    - Class: rviz_default_plugins/LaserScan
+      Name: LiDAR
+      Enabled: true
+      Topic:
+        Value: /scan
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+      Style: Flat Squares
+      Size (m): 0.07
+      Color Transformer: FlatColor
+      Color: 65; 230; 195
+    - Class: rviz_default_plugins/Axes
+      Name: Robot
+      Reference Frame: base_footprint
+      Length: 0.55
+      Radius: 0.035
+      Enabled: true
+    - Class: rviz_default_plugins/Path
+      Name: Planned route
+      Enabled: true
+      Topic:
+        Value: /mission/route
+      Color: 255; 148; 38
+      Line Style: Billboards
+      Line Width: 0.045
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Cleaning targets
+      Enabled: true
+      Topic:
+        Value: /mission/targets
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/SetGoal
+      Topic:
+        Value: /goal_pose
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Scale: 48
+      X: 0
+      Y: 0
+      Angle: 0
+Window Geometry:
+  Height: 800
+  Width: 1200

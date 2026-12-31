@@ -1,0 +1,22 @@
+RoverLab 3D
+Derived from the Group 17 cleaning_slam project for AI Planning for Robot Systems.
+
+The project retains the original Apache-2.0 package declaration. This edition
+modifies the URDF, SDF, launch descriptions, training environment, mapping,
+checkpoint representation and ROS controllers. It adds a shared mission,
+MuJoCo adapter, interactive console and regression suite.
+The original trained networks and historical logs are credited to the team.
+
+RoverLab Studio V3 adds procedural desktop environments, brush coverage,
+simulated service, camera-based dirt cues, a floor editor, mission charts,
+save and restore, additional tests and a recording tool.
+
+RoverLab Fleet V4 adds a paired MuJoCo mission, routing algorithms,
+scan matching, a shared survey, dispatch, a new SAC training pipeline
+and learned weights, mission recovery, experiments and tests.
+
+RoverLab Fleet V5 adds a live dashboard, benchmark runner, mission archive,
+trajectory playback, portable reports and Windows distribution tools.
+The portable runtime includes components under their respective upstream
+licenses. See runtime/LICENSE.txt, runtime/MSVC-LICENSE.txt, runtime/tcl
+and the package metadata and license files in runtime/site.

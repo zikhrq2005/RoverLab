@@ -1,0 +1,7 @@
+scene,controller,outcome,cleaned,contacts,seconds,path_m,closest_ray_m,blended_steps,yield_steps
+parked,classic,DOCKED,4,0,109.0,27.998,0.289,0,0
+parked,ddqn,DOCKED,4,0,120.4,28.004,0.294,1042,0
+parked,ppo,DOCKED,4,0,124.4,27.974,0.276,1071,0
+moving,classic,DOCKED,4,0,109.0,27.998,0.289,0,0
+moving,ddqn,DOCKED,4,0,120.4,28.004,0.294,1042,0
+moving,ppo,DOCKED,4,0,124.5,27.979,0.276,1072,0
