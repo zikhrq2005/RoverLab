@@ -2,6 +2,8 @@
 
 A desktop robotics lab for testing how two autonomous cleaners share a room. Change a route planner, close a lane, or call one rover home. Watch the other adapt, then replay the mission and measure the cost of the change.
 
+**[Download for Windows x64](https://github.com/zikhrq2005/RoverLab/releases/download/v5.0.0/RoverLab-Windows.zip)** · [Release notes and checksums](https://github.com/zikhrq2005/RoverLab/releases/tag/v5.0.0)
+
 [الدليل بالعربي](docs/windows-ar.md) · [Example mission report](docs/mission.pdf) · [Comparison PDF](docs/comparison.pdf) · [Training notebook](notebooks/Train_SAC.ipynb) · [ROS 2 and Gazebo](docs/ros.md)
 
 ![Two robots dividing a furnished room, with paths and shared coverage](docs/fleet.png)
